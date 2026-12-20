@@ -1,0 +1,57 @@
+# ganakix (Java and Kotlin)
+
+A thin client for the Ganakix astrology API: one method per route, Java 11+,
+no dependencies (java.net.http and a small JSON reader of its own). Kotlin
+uses the same jar.
+
+> Preview release, version 0.1.0. Maven coordinates: `com.ganakix:ganakix:0.1.0`.
+
+## Quickstart (Java)
+
+```java
+import com.ganakix.GanakixClient;
+import com.ganakix.GanakixException;
+import java.util.Map;
+
+GanakixClient ganakix = new GanakixClient(System.getenv("GANAKIX_API_KEY"));
+try {
+    Map<String, Object> reply = ganakix.panchanga(Map.of(
+        "datetime_utc", "2024-06-15T04:00:00Z",
+        "latitude", 51.5074,
+        "longitude", -0.1278,
+        "timezone", "Europe/London"));
+    System.out.println(reply.get("data"));
+} catch (GanakixException e) {
+    System.out.println(e.getStatus() + " " + e.getCode() + " " + e.getRequestId());
+}
+```
+
+## Quickstart (Kotlin)
+
+```kotlin
+val ganakix = GanakixClient(System.getenv("GANAKIX_API_KEY"))
+try {
+    val reply = ganakix.panchanga(mapOf(
+        "datetime_utc" to "2024-06-15T04:00:00Z",
+        "latitude" to 51.5074,
+        "longitude" to -0.1278,
+        "timezone" to "Europe/London"))
+    println(reply["data"])
+} catch (e: GanakixException) {
+    println("${e.status} ${e.code} ${e.requestId}")
+}
+```
+
+POST routes take the body as a `Map` (with an optional request id); GET routes
+take their path and query parameters as arguments, `null` for an optional one,
+and the request id last. Replies are `Map<String, Object>`: objects are maps,
+arrays lists, whole numbers `Long`. Pass your own `Transport` for tests or
+another HTTP library.
+
+## Develop
+
+No build tool is needed to test:
+
+```sh
+javac --release 11 -d out $(find src -name "*.java") && java -cp out com.ganakix.ClientTest
+```
