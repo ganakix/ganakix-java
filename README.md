@@ -48,6 +48,15 @@ and the request id last. Replies are `Map<String, Object>`: objects are maps,
 arrays lists, whole numbers `Long`. Pass your own `Transport` for tests or
 another HTTP library.
 
+## Live smoke test
+
+One live `/birth-chart` call with a made-up chart, to check a key and a server. It needs `GANAKIX_API_KEY`; `GANAKIX_BASE_URL` is optional (the default is `https://api.ganakix.com/v1`). It prints the request id and exits 0 on success, 1 on an error reply, 2 without a key. It never prints the key.
+
+```sh
+javac -d out src/main/java/com/ganakix/*.java smoke/Smoke.java
+GANAKIX_API_KEY=... java -cp out Smoke
+```
+
 ## Develop
 
 No build tool is needed to test:

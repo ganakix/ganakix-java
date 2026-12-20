@@ -10,8 +10,10 @@
   <packaging>jar</packaging>
   <name>Ganakix API client</name>
   <description>A thin client for the Ganakix astrology API, for Java 11+ and Kotlin: one method per route, no dependencies.</description>
+  <url>https://ganakix.com</url>
   <organization>
     <name>Ganakix</name>
+    <url>https://ganakix.com</url>
   </organization>
   <licenses>
     <license>
@@ -20,6 +22,19 @@
       <comments>Copyright (c) 2026 Ganakix</comments>
     </license>
   </licenses>
+  <developers>
+    <developer>
+      <id>ganakix</id>
+      <name>Ganakix</name>
+      <organization>Ganakix</organization>
+      <organizationUrl>https://ganakix.com</organizationUrl>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:https://github.com/ganakix/ganakix-java.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/ganakix/ganakix-java.git</developerConnection>
+    <url>https://github.com/ganakix/ganakix-java</url>
+  </scm>
   <properties>
     <maven.compiler.release>11</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
