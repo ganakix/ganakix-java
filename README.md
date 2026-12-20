@@ -6,6 +6,17 @@ uses the same jar.
 
 > Preview release, version 0.1.0. Maven coordinates: `com.ganakix:ganakix:0.1.0`.
 
+## Install
+
+From GitHub, until the version tag is on JitPack:
+
+```sh
+git clone https://github.com/ganakix/ganakix-java
+cd ganakix-java && mvn install
+```
+
+Then depend on `com.ganakix:ganakix:0.1.0` (Gradle: add `mavenLocal()` to your repositories).
+
 ## Quickstart (Java)
 
 ```java

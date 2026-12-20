@@ -1,0 +1,4 @@
+# JitPack builds this repository from a version tag, as
+# com.github.ganakix:ganakix-java:v0.1.0. The pom compiles for Java 11.
+jdk:
+  - openjdk17
