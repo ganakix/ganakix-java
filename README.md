@@ -8,7 +8,31 @@ uses the same jar.
 
 ## Install
 
-From GitHub, until the version tag is on JitPack:
+From JitPack ([ganakix/ganakix-java](https://jitpack.io/#ganakix/ganakix-java)). Maven, in your pom.xml:
+
+```xml
+<repositories>
+  <repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+  </repository>
+</repositories>
+
+<dependency>
+  <groupId>com.github.ganakix</groupId>
+  <artifactId>ganakix-java</artifactId>
+  <version>v0.1.0</version>
+</dependency>
+```
+
+Gradle (Kotlin), in build.gradle.kts:
+
+```kotlin
+repositories { maven("https://jitpack.io") }
+dependencies { implementation("com.github.ganakix:ganakix-java:v0.1.0") }
+```
+
+Or from GitHub, into your local Maven repository:
 
 ```sh
 git clone https://github.com/ganakix/ganakix-java
