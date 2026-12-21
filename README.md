@@ -4,7 +4,7 @@ A thin client for the Ganakix astrology API: one method per route, Java 11+,
 no dependencies (java.net.http and a small JSON reader of its own). Kotlin
 uses the same jar.
 
-> Preview release, version 0.1.0. Maven coordinates: `com.ganakix:ganakix:0.1.0`.
+> Preview release, version 0.1.1. Maven coordinates: `com.ganakix:ganakix:0.1.1`.
 
 ## Install
 
@@ -21,7 +21,7 @@ From JitPack ([ganakix/ganakix-java](https://jitpack.io/#ganakix/ganakix-java)).
 <dependency>
   <groupId>com.github.ganakix</groupId>
   <artifactId>ganakix-java</artifactId>
-  <version>v0.1.0</version>
+  <version>v0.1.1</version>
 </dependency>
 ```
 
@@ -29,7 +29,7 @@ Gradle (Kotlin), in build.gradle.kts:
 
 ```kotlin
 repositories { maven("https://jitpack.io") }
-dependencies { implementation("com.github.ganakix:ganakix-java:v0.1.0") }
+dependencies { implementation("com.github.ganakix:ganakix-java:v0.1.1") }
 ```
 
 Or from GitHub, into your local Maven repository:
@@ -39,7 +39,7 @@ git clone https://github.com/ganakix/ganakix-java
 cd ganakix-java && mvn install
 ```
 
-Then depend on `com.ganakix:ganakix:0.1.0` (Gradle: add `mavenLocal()` to your repositories).
+Then depend on `com.ganakix:ganakix:0.1.1` (Gradle: add `mavenLocal()` to your repositories).
 
 ## Quickstart (Java)
 

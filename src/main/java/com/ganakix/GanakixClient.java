@@ -31,7 +31,7 @@ import java.util.regex.Pattern;
  */
 public class GanakixClient extends Operations {
     public static final String DEFAULT_BASE_URL = "https://api.ganakix.com/v1";
-    public static final String VERSION = "0.1.0";
+    public static final String VERSION = "0.1.1";
     private static final Pattern PATH_PARAM = Pattern.compile("\\{(\\w+)\\}");
 
     private final String apiKey;
