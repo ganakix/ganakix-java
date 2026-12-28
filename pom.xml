@@ -6,7 +6,7 @@
   <!-- Draft: the group id and the release are the owner's to choose and publish. -->
   <groupId>com.ganakix</groupId>
   <artifactId>ganakix</artifactId>
-  <version>0.1.1</version>
+  <version>0.1.2</version>
   <packaging>jar</packaging>
   <name>Ganakix API client</name>
   <description>A thin client for the Ganakix astrology API, for Java 11+ and Kotlin: one method per route, no dependencies.</description>

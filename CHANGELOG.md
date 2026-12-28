@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2 (2026-12-29)
+
+The README says where to get an API key and where the API reference is. The
+client is unchanged.
+
 ## 0.1.1 (2026-12-21)
 
 Build fix only; the client is unchanged. The Maven build plugins are pinned
